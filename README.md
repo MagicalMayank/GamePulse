@@ -1,6 +1,6 @@
 # GamePulse — Player Churn Prediction & Engagement Analytics Platform
 
-> **Disclaimer:** GamePulse is an independent end-to-end data science portfolio project. All player records, gameplay sessions, transactions, churn labels, and model metrics are **100% synthetic** (`seed=42`) and do **not** represent real players or Electronic Arts (EA) systems, data, or business outcomes.
+> **Disclaimer:** GamePulse is an independent end-to-end data science project. All player records, gameplay sessions, transactions, churn labels, and model metrics are **100% synthetic** (`seed=42`) and do **not** represent real players, live commercial games, or real-world business outcomes.
 
 ---
 
@@ -176,18 +176,9 @@ streamlit run app.py
 
 ---
 
-## Deploying to Streamlit Community Cloud
-
-1. Push this repository to GitHub (large raw datasets and SQLite files are excluded by `.gitignore`, while lightweight `models/` artifacts are included).
-2. In [Streamlit Community Cloud](https://share.streamlit.io/), click **New app**, select your repository, branch `main`, and main file path `app.py`.
-3. On first boot in an ephemeral container, `src/dashboard_utils.py` automatically runs `ensure_artifacts_ready()` to regenerate the synthetic dataset, SQLite database, and snapshot features locally in a few seconds before caching them.
-4. Keep `DEFAULT_N_PLAYERS` within free-tier memory/CPU limits (10,000 players fits comfortably within 1 GB RAM).
-
----
-
 ## Limitations & Ethical Considerations
 
-- **Synthetic Scope:** Simulated player activity cannot establish how real players or EA customers behave.
+- **Synthetic Scope:** Simulated player activity cannot establish how real players behave in live production environments.
 - **Probabilistic Estimates:** Predicted churn probabilities are statistical estimates for a fixed 7-day operational horizon, not certainties.
 - **No Causal Claims:** SHAP values, permutation importance, and segment correlations describe model associations and observed patterns; causal claims require randomized controlled experiments (A/B tests).
 - **Responsible Retention:** Avoid manipulative dark patterns, aggressive notification spam, or exploitative monetization tactics.
