@@ -4,9 +4,31 @@
 
 ---
 
-## Overview
+## Why GamePulse? (Project Utility & Real-World Value)
 
-GamePulse demonstrates a complete, leakage-free data science workflow for video-game player engagement and 7-day churn prediction:
+Live-service games lose players quietly before they ever stop logging in completely—session frequency drops, match win rates dip, progression stalls, or gaps between logins widen. By the time a player is completely inactive, re-engagement is far harder and costlier.
+
+**GamePulse solves the early-warning and decision-support gap** by turning raw session and purchase telemetry into actionable, explainable retention intelligence:
+
+- **Early Risk Detection (7-Day Horizon):** Estimates each active player's probability of becoming inactive over the next 7 days using strictly point-in-time (`<= t`) historical behavior—giving live-ops and product teams lead time before disengagement becomes permanent.
+- **Explainable Predictions, Not Black-Box Scores:** Pairs every risk score with **SHAP feature attributions** and **permutation importance**, showing *why* a player is flagged (e.g., falling recent 7-day sessions, rising days since last login, or stalled progression) so teams can tailor non-intrusive interventions rather than sending generic blasts.
+- **Actionable Player Segmentation:** Groups the active player base into five transparent behavioral segments (`Highly Engaged`, `Casual`, `New Players`, `Declining Engagement`, `At-Risk`) and pairs segment churn rates with **A/B-testable retention hypotheses**.
+- **Leakage-Safe Engineering Reference:** Serves as a clean, reproducible blueprint for time-aware churn modeling—enforcing disjoint chronological snapshot windows, train-only SMOTE/imbalance handling, validation threshold tuning, probability calibration checks, and SQL-to-Pandas parity verification.
+- **Self-Service Scoring & Analytics UI:** Equips non-technical stakeholders with an interactive 5-page Streamlit workspace to monitor DAU/WAU, inspect individual player histories, run what-if simulations, and score batch CSV cohorts with strict input validation.
+
+### Who Benefits & Decisions Enabled
+
+| Role | Primary Utility in GamePulse | Decisions Supported |
+|---|---|---|
+| **Product / Live-Ops Lead** | Executive Overview, Cohort Heatmap & Retention Insights | Track DAU/WAU health, spot drop-offs by device or acquisition channel, and prioritize A/B tests for high-churn segments. |
+| **Retention / CRM Analyst** | Player Analytics & Churn Prediction (Single + Batch CSV) | Inspect player session/spend trajectories, score player cohorts into `Low` / `Moderate` / `High` risk bands, and design targeted opt-in re-engagement campaigns. |
+| **Data Scientist / ML Engineer** | Model Performance, SQLite Queries & Notebooks | Benchmark unweighted vs. class-weighted vs. SMOTE pipelines, inspect calibration (Brier score) vs. ranking (PR-AUC / ROC-AUC), and validate zero target leakage. |
+
+---
+
+## End-to-End Architecture & Workflow
+
+GamePulse implements a complete, reproducible pipeline from raw telemetry to interactive deployment:
 
 1. **Reproducible Synthetic Data Pipeline**: Generates 10,000 fictional players, 369,446 gameplay sessions, and 12,682 simulated purchases across 120 calendar days (`2025-09-01` to `2025-12-29`).
 2. **Validation & SQLite Analytics**: Enforces primary/foreign-key integrity, date ordering, and numeric bounds; persists data to SQLite (`data/processed/gamepulse.db`) and validates 7 documented SQL analytics queries against Pandas.
