@@ -1,0 +1,5 @@
+{
+  "dau_matches_pandas": true,
+  "spend_matches_pandas": true,
+  "churn_by_device_matches_pandas": true
+}

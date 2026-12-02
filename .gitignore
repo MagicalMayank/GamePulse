@@ -1,0 +1,27 @@
+# Environments
+.venv/
+venv/
+env/
+.python-version
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Large generated raw datasets & SQLite DB (reproducible via pipeline)
+data/raw/*.csv
+data/raw/*.parquet
+data/processed/*.db
+data/processed/*.sqlite
+data/processed/*.csv
+data/processed/*.parquet
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

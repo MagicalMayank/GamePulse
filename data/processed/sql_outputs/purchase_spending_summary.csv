@@ -1,0 +1,6 @@
+purchase_category,transaction_count,unique_buyers,avg_purchases_per_buyer,avg_order_value,total_simulated_spend
+Cosmetic Skin,4553,2577,1.77,9.99,45484.47
+Battle Pass,2485,1690,1.47,14.99,37250.15
+Expansion DLC,1017,854,1.19,29.99,30499.83
+Currency Pack,3344,2120,1.58,4.99,16686.56
+Starter Bundle,1283,1041,1.23,2.99,3836.17

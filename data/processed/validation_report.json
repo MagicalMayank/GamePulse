@@ -1,0 +1,36 @@
+{
+  "raw_counts": {
+    "players": 10000,
+    "game_sessions": 369446,
+    "player_transactions": 12682
+  },
+  "issues_removed": {
+    "players_dup_or_null_pk": 0,
+    "sessions_dup_or_null_pk": 0,
+    "transactions_dup_or_null_pk": 0,
+    "sessions_orphan_fk": 0,
+    "transactions_orphan_fk": 0,
+    "sessions_invalid_ranges": 0,
+    "transactions_invalid_ranges": 0,
+    "sessions_before_registration": 0,
+    "transactions_before_registration": 0
+  },
+  "clean_counts": {
+    "players": 10000,
+    "game_sessions": 369446,
+    "player_transactions": 12682
+  },
+  "missing_values": {
+    "players": 0,
+    "game_sessions": 0,
+    "player_transactions": 0
+  },
+  "date_ranges": {
+    "registration_min": "2025-07-03",
+    "registration_max": "2025-12-14",
+    "session_min": "2025-09-01 00:00:57",
+    "session_max": "2025-12-29 23:59:33",
+    "transaction_min": "2025-09-01 01:14:31",
+    "transaction_max": "2025-12-29 23:55:21"
+  }
+}

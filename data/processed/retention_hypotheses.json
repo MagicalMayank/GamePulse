@@ -1,0 +1,26 @@
+[
+  {
+    "id": "H1",
+    "target_segment": "Declining Engagement",
+    "observation": "Players showing a >=40% week-over-week drop in session frequency exhibit an observed 7-day churn rate of 24.53% (compared with 3.06% in Highly Engaged players).",
+    "hypothesis": "Re-engaging Declining Engagement players with personalized goal reminders or a mid-week milestone event may reduce 7-day inactivity relative to a no-message control group.",
+    "proposed_experiment": "Randomized A/B test on eligible Declining Engagement players (50/50 split) testing an opt-in weekend quest prompt vs. standard experience, measuring 7-day return rate and opt-out rate.",
+    "ethical_guardrail": "Limit notification frequency and avoid FOMO timers or manipulative dark patterns."
+  },
+  {
+    "id": "H2",
+    "target_segment": "At-Risk",
+    "observation": "Players inactive for 6+ days within the 14-day window show a 58.66% 7-day churn rate.",
+    "hypothesis": "Surfacing a low-friction return summary ('what changed since your last session' + casual mode match) may help lapsed players resume play without overwhelming complexity.",
+    "proposed_experiment": "A/B test targeting players crossing days_since_last_login >= 6 with an email/launcher changelog digest vs. holdout control, tracking 7-day and 28-day retention.",
+    "ethical_guardrail": "Respect player communication preferences and avoid aggressive re-engagement spam."
+  },
+  {
+    "id": "H3",
+    "target_segment": "New Players",
+    "observation": "New players (<=25 days tenure) experience a 24.65% 7-day churn rate; early progression and match-outcome friction frequently co-occur with early drop-off.",
+    "hypothesis": "Smoothing early onboarding pacing and skill-based matchmaking during the first 14 days may correlate with improved Week-2 cohort retention.",
+    "proposed_experiment": "Cohort A/B test comparing guided starter milestones vs. current onboarding on newly registered accounts, evaluated on Day-7 and Day-14 retention.",
+    "ethical_guardrail": "Ensure fair matchmaking transparency and never artificially rig competitive matches."
+  }
+]

@@ -1,0 +1,16 @@
+device_type,acquisition_channel,eligible_players,churned_players,churn_rate_pct
+Console,Social Media,570,150,26.32
+Mobile,Paid Search,354,86,24.29
+Console,Paid Search,488,118,24.18
+Console,Organic,784,182,23.21
+PC,Social Media,616,141,22.89
+Console,Creator Referral,397,90,22.67
+PC,Creator Referral,465,103,22.15
+Mobile,Organic,566,125,22.08
+Mobile,Platform Store,196,43,21.94
+PC,Platform Store,298,64,21.48
+Mobile,Social Media,331,69,20.85
+PC,Organic,888,182,20.5
+Mobile,Creator Referral,302,61,20.2
+PC,Paid Search,565,110,19.47
+Console,Platform Store,223,43,19.28
